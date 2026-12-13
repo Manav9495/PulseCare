@@ -119,9 +119,21 @@ textarea {
   font-variant-numeric: tabular-nums;
 }
 
-/* Section rhythm */
+/* Section rhythm: every top-level section gets the same block padding —
+   64px desktop, 48px mobile. Bare section.container blocks (app panel,
+   detail-page bodies) previously had none. */
 .section {
   padding-block: var(--space-16);
+}
+
+section.container:not(.cat-index-section, .bk-shell) {
+  padding-block: var(--space-16);
+}
+
+@media (max-width: 47.99rem) {
+  section.container:not(.cat-index-section, .bk-shell) {
+    padding-block: var(--space-12);
+  }
 }
 
 .section[id] {

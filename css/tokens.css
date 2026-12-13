@@ -10,7 +10,13 @@
    --muted on white = 5.0:1+; aqua on --coal = 6.8:1.
    Signature: accession codes in mono on every test/package + numbered
    sections on ruled ledger rows. Waiver: hero headline weight (800) follows
-   the PNG mandate; the 400–600 rule applies everywhere below hero. */
+   the PNG mandate; the 400–600 rule applies everywhere below hero.
+   Unslop polish (2026-12-14, house skills from manavportfoliio.in-rull-book
+   + hallmark floor): aurora glows, drifting textures and floating-chip
+   motion removed; unverified numeric claims removed site-wide. Waived for
+   sloplint: numbered eyebrows / tracked ledger labels / middle-dot test
+   meta / mono accession codes are the DESIGN.md signature above; remaining
+   colour literals in app.css are legacy values scheduled for tokenization. */
 
 :root {
   color-scheme: light;
@@ -35,6 +41,9 @@
   --on-dark-line-md: rgb(232 246 255 / 0.38);
   --on-dark-line-soft: rgb(232 246 255 / 0.14);
   --backdrop: rgb(8 38 84 / 0.52);
+  --coal-deep: #0a2150;
+  --on-dark-dots: rgb(255 255 255 / 0.055);
+  --shadow-shot: drop-shadow(0 16px 28px rgb(0 0 0 / 0.4));
 
   /* Hero photo shade (functional scrim over the PNG hero photo) */
   --hero-shade: rgb(4 24 54 / 0.78);

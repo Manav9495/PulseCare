@@ -4,7 +4,7 @@
 
 /* ---------- Page hero + breadcrumbs ---------- */
 .page-hero {
-  padding-top: var(--space-10);
+  padding-block: var(--space-12) var(--space-16);
 }
 
 .breadcrumbs {
@@ -544,7 +544,7 @@
 
 /* ---------- Category hub redesign: dark hero, chips, popular rail ---------- */
 .hub-hero-section {
-  padding-top: var(--space-8);
+  padding-block: var(--space-10) var(--space-16);
 }
 
 .hub-hero-panel {
@@ -1738,5 +1738,15 @@
   .pkg-card.is-popular .pkg-features {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     column-gap: var(--space-8);
+  }
+}
+
+@media (max-width: 47.99rem) {
+  .page-hero {
+    padding-block: var(--space-10) var(--space-12);
+  }
+
+  .hub-hero-section {
+    padding-block: var(--space-8) var(--space-12);
   }
 }

@@ -18,8 +18,8 @@ Ocean Breeze palette (`IMG_2659.jpg`): primary `#0B3D91`, secondary
   flush to the left screen edge with square left corners and 50px right
   corners, copy and booking form constrained to a 1350px inner container,
   carousel arrows/dots, and the Quick Test Booking card on the photo.
-  (2) One phone in the app
-  section showing a real lipid report with bars. Nothing else is decorated.
+  (2) Three app screenshots side by side in the app
+  section. Nothing else is decorated.
 - **Signature.** Accession codes (`PC-P-001`, `PC-R-004`, `PC-H-001`) in IBM
   Plex Mono on every test and package, plus numbered sections (`01 — Pathology tests`,
   `02 — Radiology tests`) on ruled ledger rows.
@@ -33,8 +33,8 @@ Ocean Breeze palette (`IMG_2659.jpg`): primary `#0B3D91`, secondary
   button. Counts and an Expand all control sit above the ledger, and
   filtering auto-opens matching families. Catalogue sections use a sticky
   left rail (radiology rail flips right on desktop).
-- Diagonal banner with tilted phones → one quiet white panel, one
-  straight phone, deep-blue store buttons.
+- Diagonal banner with tilted phones → one quiet dark panel, three
+  straight screenshots side by side, deep-blue store buttons.
 - Partner pitch + repeated form → ruled trust rows beside a reception-desk
   booking slip.
 - Four equal pricing cards → full-width ruled rows; the popular package is
@@ -47,7 +47,7 @@ Ocean Breeze palette (`IMG_2659.jpg`): primary `#0B3D91`, secondary
 - Wall of city links → two-column numbered index with an accordion panel.
 - Footer → dark inset panel (deep-blue gradient, dotted texture, 28px radius):
   brand + email pill, Useful Links, Our Services, Opening Hours, a
-  Medical Address / Email / Call band (placeholder number), circular socials
+  Medical Address / Email / Call band, circular socials
   and a circular back-to-top.
 
 ## Tokens (`css/tokens.css`)
@@ -93,7 +93,7 @@ scroll-spy, Health Packages, basket icon, Login, primary call-back) · redesigne
 live price/report summary) · category
 index · catalogue rail + grouped test
 ledger (search, filter chips, expandable families with sub-test Add toggles,
-Expand all) · app panel with code-built phone ·
+Expand all) · app panel with three app screenshots ·
 trust rows + partner form · package ledger · steps flow · stories ·
 Gold panel + card · blog ledger · city index accordion · FAQ accordion ·
 dark inset footer panel with contact band.

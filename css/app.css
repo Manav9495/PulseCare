@@ -1195,7 +1195,7 @@ body::before {
 
 /* ---------- Category index (below hero: no cards, ruled rows) ---------- */
 .cat-index-section {
-  padding-block: var(--space-2) var(--space-4);
+  padding-block: var(--space-6) var(--space-8);
 }
 
 .cat-index {
@@ -2964,56 +2964,24 @@ body::before {
   margin: var(--space-6);
   border-radius: 28px;
   color: var(--coal-muted);
-  padding: var(--space-16) 0 var(--space-8);
+  padding: var(--space-16) 0 var(--space-12);
   background-color: var(--ink);
   background-image:
-    linear-gradient(160deg, #0a2150 0%, var(--ink) 34%, var(--coal) 72%, var(--accent-dark) 100%);
+    linear-gradient(160deg, var(--coal-deep) 0%, var(--ink) 34%, var(--coal) 72%, var(--accent-dark) 100%);
   background-size: 100% 100%;
   box-shadow: var(--shadow-lift);
 }
 
-/* Moving background: sky/aqua aurora glows drifting behind the content,
-   plus a slow diagonal drift of the dotted texture. Decorative only. */
-.site-footer::before {
-  content: "";
-  position: absolute;
-  inset: -25%;
-  z-index: -2;
-  pointer-events: none;
-  background:
-    radial-gradient(38rem 20rem at 18% 22%, rgb(59 167 242 / 0.30), transparent 70%),
-    radial-gradient(44rem 24rem at 82% 78%, rgb(127 231 214 / 0.20), transparent 70%),
-    radial-gradient(30rem 18rem at 65% 12%, rgb(59 167 242 / 0.16), transparent 70%);
-  filter: blur(6px);
-  animation: footer-aurora 18s ease-in-out infinite alternate;
-}
-
+/* Quiet dark panel: solid deep blue with a static dotted texture.
+   Aurora glows and drifting texture removed (unslop passes 2 and 9). */
 .site-footer::after {
   content: "";
   position: absolute;
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  background-image: radial-gradient(rgb(255 255 255 / 0.055) 1px, transparent 1.6px);
+  background-image: radial-gradient(var(--on-dark-dots) 1px, transparent 1.6px);
   background-size: 22px 22px;
-  animation: footer-dots 7s linear infinite;
-}
-
-@keyframes footer-aurora {
-  from { transform: translate3d(-2.5%, -1.5%, 0) scale(1); }
-  to { transform: translate3d(2.5%, 2%, 0) scale(1.08); }
-}
-
-@keyframes footer-dots {
-  from { background-position: 0 0; }
-  to { background-position: 22px 22px; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .site-footer::before,
-  .site-footer::after {
-    animation: none;
-  }
 }
 
 .site-footer .container {
@@ -3170,7 +3138,7 @@ body::before {
   white-space: nowrap;
 }
 
-/* Contact band: address / email / call (placeholder number) */
+/* Contact band: address / email / call */
 .footer-band {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -3251,6 +3219,16 @@ a.footer-band-value:hover {
 .footer-copy {
   color: var(--coal-ink);
   font-weight: 500;
+}
+
+.footer-copy a {
+  color: var(--aqua);
+  text-decoration: none;
+}
+
+.footer-copy a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .footer-demo {
@@ -4081,7 +4059,7 @@ html {
   }
 }
 
-/* ---------- App panel redesign: dark aurora panel, floating chips,
+/* ---------- App panel redesign: quiet dark panel, static chips,
    animated report bars ---------- */
 .app-panel {
   position: relative;
@@ -4092,24 +4070,11 @@ html {
   color: var(--coal-ink);
   background-color: var(--ink);
   background-image:
-    radial-gradient(rgb(255 255 255 / 0.05) 1px, transparent 1.6px),
-    linear-gradient(150deg, #0a2150 0%, var(--ink) 38%, var(--coal) 78%, var(--accent-dark) 100%);
+    radial-gradient(var(--on-dark-dots) 1px, transparent 1.6px),
+    linear-gradient(150deg, var(--coal-deep) 0%, var(--ink) 38%, var(--coal) 78%, var(--accent-dark) 100%);
   background-size: 22px 22px, 100% 100%;
   border-color: var(--on-dark-line-soft);
   box-shadow: var(--shadow-lift);
-}
-
-.app-panel::before {
-  content: "";
-  position: absolute;
-  inset: -25%;
-  z-index: -1;
-  pointer-events: none;
-  background:
-    radial-gradient(34rem 18rem at 12% 18%, rgb(59 167 242 / 0.32), transparent 70%),
-    radial-gradient(36rem 20rem at 88% 82%, rgb(127 231 214 / 0.20), transparent 70%);
-  filter: blur(6px);
-  animation: footer-aurora 16s ease-in-out infinite alternate;
 }
 
 .app-panel h2 {
@@ -4215,18 +4180,19 @@ html {
 }
 
 /* Report bars animate in when the panel scrolls into view (JS only;
-   without JS they render at their final width) */
+   without JS they render at their final width). Transform only. */
 .bar-row .bar span {
   width: var(--w, 50%);
+  transform-origin: left center;
 }
 
 .js .bar-row .bar span {
-  width: 0;
-  transition: width 1s var(--ease-out);
+  transform: scaleX(0);
+  transition: transform 1s var(--ease-out);
 }
 
 .js .app-panel.is-in .bar-row .bar span {
-  width: var(--w, 50%);
+  transform: scaleX(1);
 }
 
 .js .app-panel.is-in .bar-row:nth-of-type(2) .bar span {
@@ -4251,7 +4217,6 @@ html {
   backdrop-filter: blur(8px);
   color: var(--ink);
   box-shadow: var(--shadow-lift);
-  animation: phone-float 6s ease-in-out infinite alternate;
 }
 
 .phone-chip .icon {
@@ -4284,25 +4249,11 @@ html {
 .phone-chip-2 {
   bottom: 15%;
   right: 0;
-  animation-delay: 1.2s;
 }
 
 .phone-chip-3 {
   bottom: -2%;
   left: 4%;
-  animation-delay: 2.1s;
-}
-
-@keyframes phone-float {
-  from { transform: translateY(0); }
-  to { transform: translateY(-8px); }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .app-panel::before,
-  .phone-chip {
-    animation: none;
-  }
 }
 
 @media (max-width: 47.99rem) {
@@ -4320,6 +4271,79 @@ html {
 
   .phone-chip-2 {
     bottom: 5%;
+  }
+}
+
+/* App screenshots: compact side-by-side layout — copy left, the three
+   real app screens small in a row on the right. The PNGs already carry
+   their phone frame, so no frame is drawn here. */
+.app-panel {
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: var(--space-10);
+  align-items: center;
+  padding: var(--space-10);
+}
+
+.app-copy {
+  min-width: 0;
+}
+
+.app-shots {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-3);
+  align-items: start;
+  min-width: 0;
+  margin: 0;
+}
+
+.app-shot {
+  margin: 0;
+  text-align: center;
+}
+
+.app-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: var(--shadow-shot);
+}
+
+.app-shot-mid {
+  transform: translateY(-0.75rem);
+}
+
+.app-shot figcaption {
+  margin-top: var(--space-2);
+  color: var(--aqua);
+  font-size: var(--text-xs);
+  line-height: 1.4;
+}
+
+@media (max-width: 63.99rem) {
+  .app-panel {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-8);
+    padding: var(--space-8) var(--space-6);
+  }
+
+  .app-shots {
+    display: flex;
+    gap: var(--space-4);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding: var(--space-2) var(--space-2) var(--space-4);
+    margin: 0 calc(var(--space-6) * -1);
+    scrollbar-width: thin;
+  }
+
+  .app-shot {
+    flex: 0 0 min(62vw, 15rem);
+    scroll-snap-align: center;
+  }
+
+  .app-shot-mid {
+    transform: none;
   }
 }
 
@@ -4355,4 +4379,312 @@ html {
   background: var(--accent);
   border-color: var(--accent);
   transform: translateY(-1px);
+}
+
+/* ---------- Section redesigns: testimonials slider, Gold, About, Partners ---------- */
+
+/* Testimonials: two infinite rows — row 1 left-to-right, row 2 right-to-left.
+   Each track holds the same six stories twice (second set aria-hidden);
+   cards carry their own right margin so the -50% loop point is seamless. */
+.testi-slider {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.testi-row {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+}
+
+.testi-track {
+  display: flex;
+  width: max-content;
+  animation: testi-ltr 55s linear infinite;
+}
+
+.testi-track-rtl {
+  animation-name: testi-rtl;
+  animation-duration: 55s;
+}
+
+.testi-row:hover .testi-track,
+.testi-row:focus-within .testi-track {
+  animation-play-state: paused;
+}
+
+@keyframes testi-ltr {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes testi-rtl {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.testi-card {
+  flex: 0 0 21.5rem;
+  display: flex;
+  flex-direction: column;
+  margin: 0 var(--space-5) 0 0;
+  padding: var(--space-6);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+.testi-card blockquote {
+  margin: 0;
+  font-size: var(--text-base);
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+.testi-card figcaption {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-top: auto;
+  padding-top: var(--space-5);
+}
+
+.testi-card figcaption span {
+  display: grid;
+  gap: 2px;
+}
+
+.testi-card figcaption strong {
+  font-size: var(--text-sm);
+}
+
+.testi-card figcaption small {
+  color: var(--muted);
+  font-size: var(--text-xs);
+}
+
+.testi-card .avatar {
+  flex: none;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  font-weight: 600;
+  font-size: var(--text-sm);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .testi-track {
+    animation: none;
+  }
+
+  .testi-row {
+    overflow-x: auto;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+}
+
+@media (max-width: 47.99rem) {
+  .testi-card {
+    flex-basis: min(78vw, 17rem);
+  }
+}
+
+/* Gold: solid panel with the quiet dot texture, price tiles, finished card */
+.gold-panel {
+  position: relative;
+  overflow: clip;
+  background-color: var(--coal);
+  background-image:
+    radial-gradient(var(--on-dark-dots) 1px, transparent 1.6px),
+    linear-gradient(150deg, var(--coal-deep) 0%, var(--ink) 42%, var(--coal) 100%);
+  background-size: 22px 22px, 100% 100%;
+  border: 1px solid var(--on-dark-line-soft);
+  box-shadow: var(--shadow-lift);
+  padding: var(--space-12);
+}
+
+.gold-prices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin: var(--space-8) 0;
+}
+
+.gold-price {
+  display: grid;
+  gap: var(--space-1);
+  padding: var(--space-5);
+  border: 1px solid var(--on-dark-line-md);
+  border-radius: var(--radius-card);
+}
+
+.gold-price span {
+  color: var(--coal-muted);
+  font-size: var(--text-sm);
+}
+
+.gold-price strong {
+  color: var(--coal-ink);
+  font-size: var(--text-h3);
+  font-weight: 600;
+}
+
+.gold-price strong em {
+  font-size: var(--text-sm);
+  font-style: normal;
+  color: var(--coal-muted);
+}
+
+.gold-price small {
+  color: var(--coal-muted);
+  font-size: var(--text-xs);
+}
+
+.gold-price.is-featured {
+  border-color: var(--aqua);
+  background: rgb(127 231 214 / 0.08);
+}
+
+.gold-card {
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-top: 6px solid var(--aqua);
+}
+
+.gold-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+  padding-top: var(--space-4);
+  border-top: 1px dashed var(--line-strong);
+  color: var(--muted);
+  font-size: var(--text-xs);
+}
+
+.gold-bars {
+  width: 7rem;
+  height: 1.75rem;
+  background: repeating-linear-gradient(90deg, var(--ink) 0 2px, transparent 2px 4px, var(--ink) 4px 7px, transparent 7px 9px, var(--ink) 9px 10px, transparent 10px 13px);
+}
+
+/* About: solid slip card, roomier rows, specimen barcode strip */
+.about-card {
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  padding: var(--space-8);
+}
+
+.about-rows li {
+  padding: var(--space-4) 0;
+}
+
+.about-barcode {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-top: var(--space-5);
+  padding-top: var(--space-5);
+  border-top: 1px dashed var(--line-strong);
+  color: var(--accent-dark);
+  font-size: var(--text-xs);
+}
+
+.about-bars {
+  width: 8rem;
+  height: 2rem;
+  background: repeating-linear-gradient(90deg, var(--ink) 0 2px, transparent 2px 4px, var(--ink) 4px 7px, transparent 7px 9px, var(--ink) 9px 10px, transparent 10px 13px);
+}
+
+#about .check-list li {
+  padding: var(--space-3) 0;
+  border-top: 1px solid var(--line);
+}
+
+#about .check-list li:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+/* Partners: numbered trust rows, accreditation tiles, solid sticky form */
+.partners-grid {
+  align-items: start;
+}
+
+.trust-rows {
+  counter-reset: trust;
+}
+
+.trust-rows li {
+  position: relative;
+  padding-left: 3.25rem;
+  counter-increment: trust;
+}
+
+.trust-rows li::before {
+  content: counter(trust, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: var(--space-4);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--accent);
+}
+
+.partner-badges li {
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--surface);
+}
+
+.panel-form {
+  position: sticky;
+  top: calc(var(--header-h) + var(--space-4));
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  padding: var(--space-8);
+  gap: var(--space-5);
+}
+
+.panel-form h3 {
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--line);
+}
+
+@media (max-width: 63.99rem) {
+  .panel-form {
+    position: static;
+  }
+}
+
+@media (max-width: 47.99rem) {
+  .gold-panel {
+    padding: var(--space-8) var(--space-6);
+  }
+
+  .gold-prices {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-3);
+  }
+
+  .gold-price {
+    padding: var(--space-4);
+  }
+
+  .about-card {
+    padding: var(--space-6);
+  }
+
+  .panel-form {
+    padding: var(--space-6);
+  }
 }

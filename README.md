@@ -80,8 +80,7 @@ Open http://localhost:8080
 
 ## Demo data — read before production
 
-Prices (INR), report times, centre counts, testimonials, blog posts, phone
-number and email are plausible placeholders, not verified PulseCare facts. Photos
+Prices (INR), report times, centre counts, testimonials, blog posts and email are plausible placeholders, not verified PulseCare facts. Photos
 are Unsplash stand-ins; radiology alt text says "imaging suite" rather than
 naming a specific scanner. Replace everything in `js/data.js` with verified
 content before any production use.

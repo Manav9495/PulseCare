@@ -361,7 +361,7 @@
     $('#centre-rating').innerHTML = starsHTML(centre.rating, centre.reviews);
     $('#centre-address-text').textContent = centre.address;
     $('#centre-phone').textContent = centre.phoneDisplay;
-    $('#centre-phone').href = 'tel:+919876543210';
+    $('#centre-phone').href = 'tel:+917303157792';
     $('#centre-media-img').src = centre.img;
     $('#centre-media-img').alt = centre.name + ' — ' + centre.area + ', ' + centre.city;
     $('#centre-facilities').innerHTML = centre.facilities.map(function (f) {
