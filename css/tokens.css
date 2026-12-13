@@ -1,0 +1,146 @@
+/* Hallmark stamp: pulsecare · custom direction, Ocean Breeze palette (owner-supplied) · genre: clinical modern-minimal · shape: reference-PNG section order, hero redesigned · signature: PC accession codes + numbered ledger sections · tone: blunt, clinical, calm. Waivers: numbered eyebrows and accented hero word are the documented v2 signature (DESIGN.md); owner headline copy kept verbatim. */
+/* PulseCare — Ocean Breeze palette (IMG_2659): #0B3D91 primary, #3BA7F2
+   secondary, #7FE7D6 tertiary, #E8F6FF background. Hero structure kept from
+   the reference PNG (photo + booking form), recoloured to Ocean Breeze.
+   Direction: blunt, clinical, calm. World: printed lab report on a cool
+   desk — ice-blue paper, ruled hairlines, deep-blue primary used for
+   actions, sky/aqua reserved for highlights. Derived shades below darken
+   the palette hues only where text needs contrast:
+   --ink #0B2447 = 14.0:1 on --paper; white on --accent (#0B3D91) = 10.0:1;
+   --muted on white = 5.0:1+; aqua on --coal = 6.8:1.
+   Signature: accession codes in mono on every test/package + numbered
+   sections on ruled ledger rows. Waiver: hero headline weight (800) follows
+   the PNG mandate; the 400–600 rule applies everywhere below hero. */
+
+:root {
+  color-scheme: light;
+
+  /* Ice ramp tinted toward the ocean palette */
+  --paper: #e8f6ff;
+  --surface: #ffffff;
+  --surface-2: #ddeffd;
+  --surface-3: #b9d9f5;
+  --ink: #0b2447;
+  --ink-2: #36546f;
+  --muted: #4f6a82;
+  --line: #bfddf6;
+  --line-strong: #8fb8de;
+
+  /* Dark surfaces: Ocean Breeze primary */
+  --coal: #0b3d91;
+  --coal-2: #1149a3;
+  --coal-ink: #ffffff;
+  --coal-muted: #a9c8ee;
+  --on-dark-line: rgb(232 246 255 / 0.22);
+  --on-dark-line-md: rgb(232 246 255 / 0.38);
+  --on-dark-line-soft: rgb(232 246 255 / 0.14);
+  --backdrop: rgb(8 38 84 / 0.52);
+
+  /* Hero photo shade (functional scrim over the PNG hero photo) */
+  --hero-shade: rgb(4 24 54 / 0.78);
+  --hero-shade-mid: rgb(4 24 54 / 0.34);
+  --hero-accent: #7fe7d6;
+
+  /* Primary: Ocean Breeze deep blue. White on --accent = 10.0:1;
+     --accent as text on paper = 9.1:1. */
+  --accent: #0b3d91;
+  --accent-dark: #072d6b;
+  --accent-soft: #ddeffd;
+  --accent-soft-ink: #0b3d91;
+
+  /* Secondary sky: chart bars, hero dot, small highlights (never body text —
+     #3BA7F2 on white is only 2.6:1). */
+  --sky: #3ba7f2;
+
+  /* Tertiary aqua: highlights on dark surfaces + membership card */
+  --aqua: #7fe7d6;
+  --aqua-ink: #0b3d91;
+
+  /* Glass (mega menu): translucent white over backdrop blur. Text on
+     --glass sits on ink/accent-dark, never muted-on-glass over imagery. */
+  --glass: rgb(255 255 255 / 0.62);
+  --glass-strong: rgb(255 255 255 / 0.78);
+  /* Dense glass for panels that float over photography (mega menu): keeps
+     body copy readable while the backdrop is still visibly blurred. */
+  --glass-panel: rgb(247 252 255 / 0.99);
+  --glass-border: rgb(255 255 255 / 0.7);
+  --glass-edge: rgb(11 61 145 / 0.16);
+  --glass-hover: rgb(255 255 255 / 0.65);
+  --glass-sheen: rgb(255 255 255 / 0.35);
+  --glass-filter: blur(20px) saturate(160%);
+  --glass-filter-md: blur(14px) saturate(150%);
+  --glass-blur-sm: blur(4px);
+  --hero-glass: rgb(232 246 255 / 0.78);
+  --aura-sky: rgb(59 167 242 / 0.16);
+  --aura-aqua: rgb(127 231 214 / 0.2);
+  --aura-sky-soft: rgb(59 167 242 / 0.1);
+
+  /* Hero spec colours (Figma export): pale rose ground, red gradients,
+     near-black ink. Red is scoped to the hero only (badge, headline line 2,
+     primary button, slider controls). */
+  --hero-bg: #f8f0f0;
+  --hero-red: #bd1922;
+  --hero-red-dark: #7e141d;
+  --hero-red-bright: #fc1e27;
+  --hero-red-soft: rgb(189 25 34 / 0.08);
+  --hero-ink: #0b1c30;
+  --hero-muted: #424751;
+  --hero-brown: #5b403d;
+  --hero-field-border: rgb(195 198 210 / 0.5);
+  --hero-form-border: rgb(195 198 210 / 0.3);
+  --hero-badge-border: rgb(255 255 255 / 0.3);
+  --hero-control-border: rgb(255 255 255 / 0.2);
+  --hero-sub: rgb(255 255 255 / 0.9);
+  --hero-trust: rgb(255 255 255 / 0.8);
+  --scrim-black: #000000;
+  --scrim-black-mid: rgb(0 0 0 / 0.66);
+  --font-hero: "Hanken Grotesk", "Archivo", sans-serif;
+
+  /* Meaning only */
+  --success: #0e7a5f;
+
+  /* Type: Archivo for interface + display, Plex Mono for figures/meta */
+  --font-display: "Archivo", "Inter", system-ui, sans-serif;
+  --font-body: "Archivo", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", monospace;
+
+  --text-display: clamp(2.5rem, 4.8vw, 3.9rem);
+  --text-h2: clamp(1.75rem, 3vw, 2.5rem);
+  --text-h3: 1.125rem;
+  --text-lg: 1.125rem;
+  --text-base: 1rem;
+  --text-sm: 0.875rem;
+  --text-xs: 0.75rem;
+
+  /* Spacing: 4px grid */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* Radius by nesting */
+  --radius-control: 8px;
+  --radius-card: 16px;
+  --radius-panel: 20px;
+  --radius-hero: 24px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 1px 2px rgb(11 61 145 / 0.06), 0 10px 28px rgb(11 61 145 / 0.08);
+  --shadow-lift: 0 2px 6px rgb(11 61 145 / 0.1), 0 20px 44px rgb(11 61 145 / 0.16);
+  --shadow-phone: 0 2px 6px rgb(8 38 84 / 0.16), 0 28px 56px rgb(8 38 84 / 0.24);
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 160ms;
+  --dur-med: 280ms;
+
+  --container: 80rem;
+  --header-h: 4.5rem;
+}
