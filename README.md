@@ -1,5 +1,7 @@
 # PulseCare
 
+> **Property of [manavportfolio.in](https://manavportfolio.in)** · Designed and built by Manav Tyagi.
+
 The PulseCare homepage, redesigned from the supplied reference PNG.
 The PNG is used as reference only for section order and
 content anatomy. The hero is redesigned after the supplied reference: a
