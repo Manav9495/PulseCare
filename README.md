@@ -2,7 +2,7 @@
 
 > **Property of [manavportfolio.in](https://manavportfolio.in)** · Designed and built by Manav Tyagi.
 
-> **Skills:** managed from the central book `manavportfoliio.in-rull-book` — the source of truth for every skill. Don't edit `skills/` here; update the book and run `node scripts/sync-skills.mjs --apply`.
+> **Skills:** managed from the central book `Manav-Design-Rull-Book` — the source of truth for every skill. Don't edit `skills/` here; update the book and run `node scripts/sync-skills.mjs --apply`.
 
 The PulseCare homepage, redesigned from the supplied reference PNG.
 The PNG is used as reference only for section order and
@@ -93,4 +93,4 @@ content before any production use.
 
 Project skills live in [`skills/`](skills/) at the root of this project. Add new
 skills and updates there first; they are later synced into the main rule book,
-[`manavportfoliio.in-rull-book`](https://github.com/Manav9495/manavportfoliio.in-rull-book).
+[`Manav-Design-Rull-Book`](https://github.com/Manav9495/Manav-Design-Rull-Book).
