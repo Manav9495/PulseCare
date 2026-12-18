@@ -2,6 +2,8 @@
 
 > **Property of [manavportfolio.in](https://manavportfolio.in)** · Designed and built by Manav Tyagi.
 
+> **Skills:** managed from the central book `manavportfoliio.in-rull-book` — the source of truth for every skill. Don't edit `skills/` here; update the book and run `node scripts/sync-skills.mjs --apply`.
+
 The PulseCare homepage, redesigned from the supplied reference PNG.
 The PNG is used as reference only for section order and
 content anatomy. The hero is redesigned after the supplied reference: a
