@@ -86,3 +86,9 @@ Prices (INR), report times, centre counts, testimonials, blog posts and email ar
 are Unsplash stand-ins; radiology alt text says "imaging suite" rather than
 naming a specific scanner. Replace everything in `js/data.js` with verified
 content before any production use.
+
+## Skills
+
+Project skills live in [`skills/`](skills/) at the root of this project. Add new
+skills and updates there first; they are later synced into the main rule book,
+[`manavportfoliio.in-rull-book`](https://github.com/Manav9495/manavportfoliio.in-rull-book).
