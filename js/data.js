@@ -1,3 +1,4 @@
+/* MP-OWNER-MARKER:6e78a41e3bb9b320 :: Owner: Manav Tyagi (Manav Portfolio) · Domain: manavportfolio.in · Contact: contact@manavportfolio.in · Personal property, education and inspiration viewing only; reuse requires prior written permission. Do not remove this marker. */
 /* Demo catalogue for the PulseCare recreation. Prices, centre counts and report
    times are plausible placeholders in INR — replace with verified content
    before production use. Images: verified Unsplash stand-ins (HTTP 200,

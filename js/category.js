@@ -1,3 +1,4 @@
+/* MP-OWNER-MARKER:6e78a41e3bb9b320 :: Owner: Manav Tyagi (Manav Portfolio) · Domain: manavportfolio.in · Contact: contact@manavportfolio.in · Personal property, education and inspiration viewing only; reuse requires prior written permission. Do not remove this marker. */
 /* Shared behaviour for the About / Pathology / Radiology / family / test
    pages: header basket count + add-to-basket toggles (same localStorage
    basket as the homepage), mobile menu, signed-in name, newsletter form. */

@@ -1,3 +1,4 @@
+/* MP-OWNER-MARKER:6e78a41e3bb9b320 :: Owner: Manav Tyagi (Manav Portfolio) · Domain: manavportfolio.in · Contact: contact@manavportfolio.in · Personal property, education and inspiration viewing only; reuse requires prior written permission. Do not remove this marker. */
 /* Preloader dismissal: fade out on window load after a minimum display
    time so the heart-fill animation is visible; a CSS auto-hide is the
    no-JS fallback, and a hard 4s safety hides it even if load stalls. */

@@ -1,3 +1,4 @@
+/* MP-OWNER-MARKER:6e78a41e3bb9b320 :: Owner: Manav Tyagi (Manav Portfolio) · Domain: manavportfolio.in · Contact: contact@manavportfolio.in · Personal property, education and inspiration viewing only; reuse requires prior written permission. Do not remove this marker. */
 /* Shared mega-menu behaviour for sub-pages (About, Pathology, Radiology,
    family/test pages and the booking flow). The homepage runs the same
    logic from js/app.js; this file keeps the identical navbar working on

@@ -1,3 +1,4 @@
+/* MP-OWNER-MARKER:6e78a41e3bb9b320 :: Owner: Manav Tyagi (Manav Portfolio) · Domain: manavportfolio.in · Contact: contact@manavportfolio.in · Personal property, education and inspiration viewing only; reuse requires prior written permission. Do not remove this marker. */
 /* PulseCare account page: login / sign-up / forgot-password demo.
    No backend — accounts and sessions live in localStorage only.
    Passwords are never stored in plain text (demo-grade hash, not security). */
