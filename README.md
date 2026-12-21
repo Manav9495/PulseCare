@@ -9,7 +9,7 @@
 
 > **Property of [manavportfolio.in](https://manavportfolio.in)** · Designed and built by Manav Tyagi.
 
-> **Skills:** managed from the central book `Manav-Design-Rull-Book` — the source of truth for every skill. Don't edit `skills/` here; update the book and run `node scripts/sync-skills.mjs --apply`.
+> **Skills:** managed from the central book `MP-Design-Rull-Book` — the source of truth for every skill. Don't edit `skills/` here; update the book and run `node scripts/sync-skills.mjs --apply`.
 
 The PulseCare homepage, redesigned from the supplied reference PNG.
 The PNG is used as reference only for section order and
@@ -100,22 +100,30 @@ content before any production use.
 
 Project skills live in [`skills/`](skills/) at the root of this project. Add new
 skills and updates there first; they are later synced into the main rule book,
-[`Manav-Design-Rull-Book`](https://github.com/Manav9495/Manav-Design-Rull-Book).
+[`MP-Design-Rull-Book`](https://github.com/Manav9495/MP-Design-Rull-Book).
 
 ## Licences
 
-This repository is governed by the licence in the root [`LICENSE`](LICENSE) file
-(ManavPortfolio Proprietary). Other Manav Portfolio licences are maintained on the
-portfolio and apply only as described for this project below — they do not all
-govern the same files at the same time.
+This repository is **mixed-license and source-available** - it is not open source.
+The root [`LICENSE`](LICENSE) is the primary project licence (PolyForm Noncommercial 1.0.0); other Manav
+Portfolio licences apply only to the content types described below, and
+third-party material always keeps its original licence.
 
 | Licence | How it applies to this project | Details |
 | --- | --- | --- |
 | ManavPortfolio Proprietary | Screens, flows, branding and copy in this repository are Manav Portfolio property. Educational and inspirational viewing is welcome; copying, redistribution or commercial reuse requires prior written permission. | [licensing-proprietary](https://manavportfolio.in/licensing-proprietary.html) |
 | PolyForm Noncommercial | The website/application code in this repository may be run, copied and modified for noncommercial purposes. Commercial use requires prior written permission. | [licensing-polyform](https://manavportfolio.in/licensing-polyform.html) |
-| CC BY-NC 4.0 | Reference only — applies if AI Agent Skills or prompt collections are added to this repository. | [licensing-cc-by-nc](https://manavportfolio.in/licensing-cc-by-nc.html) |
+| CC BY-NC 4.0 | Applies to Manav Tyagi's original skill instructions and prompt collections; imported third-party skills keep their own licences (see THIRD-PARTY-NOTICES.md). | [licensing-cc-by-nc](https://manavportfolio.in/licensing-cc-by-nc.html) |
 | CC BY-NC-ND 4.0 | Reference only — applies to original illustrations if any are added to this repository. | [licensing-cc-by-nc-nd](https://manavportfolio.in/licensing-cc-by-nc-nd.html) |
+
+- Imported skills, libraries, fonts, icons and images keep their upstream licences
+  and attribution - see [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md).
+- Skills are synced from the central
+  [Manav Design Rule Book](https://github.com/Manav9495/MP-Design-Rull-Book);
+  see [`RULE-BOOK.md`](RULE-BOOK.md).
 
 For licensing or collaboration enquiries, write to
 [contact@manavportfolio.in](mailto:contact@manavportfolio.in).
+
+Copyright (c) 2026 Manav Tyagi · [manavportfolio.in](https://manavportfolio.in) · contact@manavportfolio.in
 
